@@ -1,5 +1,5 @@
 """
-Composio actions for the supabase server.
+Composio actions for the supabase agent.
 """
 
 from composio import Composio
